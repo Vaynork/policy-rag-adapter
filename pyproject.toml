@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "policy-rag-adapter"
+version = "0.1.0"
+description = "Linear query-embedding adapter (triplet loss) to improve policy-document retrieval for RAG."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Vaynork" }]
+keywords = ["insurance", "rag", "retrieval", "embeddings", "adapter", "triplet-loss"]
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Financial and Insurance Industry",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["policy_rag_adapter"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
